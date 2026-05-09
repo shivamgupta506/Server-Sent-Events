@@ -132,7 +132,7 @@ Client                        Server
 ## 📁 Project Structure
 
 ```
-sse-demo/
+Server-Sent-Event/
 ├── pom.xml
 └── src/
     └── main/
@@ -180,8 +180,8 @@ sse-demo/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/sse-demo.git
-cd sse-demo
+git clone https://github.com/shivamgupta506/Server-Sent-Events.git
+cd Server-Sent-Event
 ```
 
 ### 2. Build the project
